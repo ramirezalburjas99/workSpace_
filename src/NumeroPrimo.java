@@ -33,3 +33,4 @@ public class NumeroPrimo
         primo.primo(num1);
     }
 }
+
