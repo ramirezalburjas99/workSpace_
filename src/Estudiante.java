@@ -23,7 +23,7 @@ public class Estudiante {
             JOptionPane.showMessageDialog(null, "El estudiante: " + nombre + " está en riesgo académico: " + promedio);
         }
     }
-
+//Se comenta el codigo para practicar al crear una nueva rama.
     static void main() {
         Estudiante registro = new Estudiante();
         registro.CalcularPromedio();
